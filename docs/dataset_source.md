@@ -34,10 +34,8 @@ The original Kaggle dataset license must be verified before redistribution or pu
 
 ## 6. Download Information
 
-- Download date: To be confirmed.
-- Downloaded by: To be completed by the group.
+- Download date: 30-11-2026
+- Downloaded by: Het Patel.
 - Original source: Kaggle.
 
-## 7. Data Integrity
 
-The original downloaded dataset will be preserved separately in `data/raw/`. All data cleaning and transformations will be performed on a separate working copy.
