@@ -109,14 +109,6 @@ These findings describe patterns in the dataset and do not prove that discounts 
 3. Investigate regional sales performance to identify opportunities for improvement.
 4. Continue monitoring customer segments and sales trends.
 
-## 10. Limitations
-
-- The dataset contains 9,994 records, below the required 15,000-row minimum.
-- The dataset does not contain a sustainability label.
-- The dataset does not provide direct environmental impact measurements.
-- The dataset does not contain a dedicated product-return status.
-- The dataset covers the period 2014–2017, so it may not represent current shopping trends.
-- The dataset's licence has not yet been independently verified.
 
 Therefore, this project focuses on sales and profitability analysis rather than making unsupported claims about sustainability.
 
@@ -127,36 +119,9 @@ Therefore, this project focuses on sales and profitability analysis rather than 
 | Het Patel | hetpatel19428-a11y | 
 | Alvin | Alvin859-afk |
 | Nevin | neville688 | 
-*Each member's contribution should reflect the work they actually completed.*
 
-## 12. How to Run the Project
 
-1. Download or clone this repository.
-2. Install the required Python libraries.
-3. Open Jupyter Notebook or JupyterLab.
-4. Open the notebooks in the `notebooks/` folder.
-5. Run the notebooks in numerical order.
 
-Install the required libraries using:
-
-```bash
-pip install -r requirements.txt
-```
-
-## 13. Conclusion
-
-This project uses Python-based data analysis to explore Superstore sales and profitability. The analysis identifies useful patterns across products, regions, customers and discounts.
-
-The findings provide a starting point for understanding business performance and making data-informed decisions.
-
-## 14. Project Files
-
-- **Dataset:** `data/`
-- **Python notebooks:** `notebooks/`
-- **Visualisations:** `visuals/`
-- **Documentation:** `docs/`
-- **Final report:** `report/`
-- **Presentation:** `presentation/`
 
 ---
 
