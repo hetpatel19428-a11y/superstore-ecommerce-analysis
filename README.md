@@ -40,7 +40,7 @@ The dataset does not contain dedicated sustainability labels or return-status in
 
 ## Team Contributions
 Het patel
-Alvin
+Alvin Mwiti
 Nevin
 
 
