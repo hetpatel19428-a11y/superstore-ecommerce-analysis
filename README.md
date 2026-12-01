@@ -118,7 +118,7 @@ Therefore, this project focuses on sales and profitability analysis rather than 
 |---|---|---|
 | Het Patel | hetpatel19428-a11y | 
 | Alvin | Alvin859-afk |
-| Nevin | neville688 | 
+| Neville | neville688 | 
 
 
 
