@@ -122,7 +122,6 @@ Therefore, this project focuses on sales and profitability analysis rather than 
 
 
 
-
 ---
 
 **Project:** DSA1080A – Programming for Data Science  
