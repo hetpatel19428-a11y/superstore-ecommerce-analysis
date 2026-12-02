@@ -1,5 +1,12 @@
 
 #DSA GROUP 6 - HET PATEL-202606201 , ALVIN-202607216 , NEVILLE-202618048
+| Group Member | GitHub Username | Contribution |
+|---|---|---|
+| Het Patel | hetpatel19428-a11y |Notebook creation  
+| Alvin | Alvin859-afk | presenttion and report making
+| Neville | neville688 | Visualization and matplotlib 
+
+
 # E-commerce of the Future: Sustainable Shopping
 
 ## 1. Project Overview
