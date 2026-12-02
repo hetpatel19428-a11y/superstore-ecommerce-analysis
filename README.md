@@ -1,5 +1,5 @@
 
-#DSA GROUP 6 - HET PATEL , ALVIN , NEVILLE
+#DSA GROUP 6 - HET PATEL-202606201 , ALVIN-202607216 , NEVILLE-202618048
 # E-commerce of the Future: Sustainable Shopping
 
 ## 1. Project Overview
